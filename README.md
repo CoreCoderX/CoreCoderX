@@ -31,25 +31,73 @@ A little structure for turning an open question into a working system.
 ## Tech Stack
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" width="58" height="58" title="Java"/>
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="58" height="58" title="TypeScript"/>
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="58" height="58" title="JavaScript"/>
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="58" height="58" title="Python"/>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="58" height="58" title="React"/>
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="58" height="58" title="REST APIs"/>
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="58" height="58" title="Docker"/>
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="58" height="58" title="MySQL"/>
+  <img src="assets/tech-svg/java-icon.svg" width="58" height="58" title="Java"/>
+  <img src="assets/tech-svg/ts-icon.svg" width="58" height="58" title="TypeScript"/>
+  <img src="assets/tech-svg/js-icon.svg" width="58" height="58" title="JavaScript"/>
+  <img src="assets/tech-svg/python-icon.svg" width="58" height="58" title="Python"/>
+  <img src="assets/tech-svg/react-icon.svg" width="58" height="58" title="React"/>
+  <img src="assets/tech-svg/restapi-icon.svg" width="58" height="58" title="REST APIs"/>
+  <img src="assets/tech-svg/docker-icon.svg" width="58" height="58" title="Docker"/>
+  <img src="assets/tech-svg/mysql-icon.svg" width="58" height="58" title="MySQL"/>
 </p>
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=dart,c,kotlin,spring,nodejs,express,fastapi,postgres,mongodb,redis,sqlite,nextjs,vite,tailwind,flutter,androidstudio,git,github,linux,cloudflare,firebase,supabase&perline=11" />
+    <img src="https://skillicons.dev/icons?i=dart,rust,kotlin,spring,nodejs,express,fastapi,postgres,mongodb,redis,sqlite,nextjs,vite,tailwind,flutter,androidstudio,git,github,linux,cloudflare,firebase,supabase&perline=11" />
   </a>
 </p>
 
 ## Selected Projects
 
 <p align="center"><em>A few systems I built to understand how things actually work.</em></p>
+
+<div align="center">
+
+### [Keymontr](https://github.com/CoreCoderX/Keymontr)
+
+**Secret scanning focused on false-positive reduction, not just pattern matching.**
+
+Secret detection is easy. False-positive reduction isn't. Keymontr scans source code for exposed credentials using multi-language pattern matching, lockfile exclusions, build output filtering, and structural detection gates.
+
+![GNU Bash](https://img.shields.io/badge/CLI%20Tool-182333?style=flat&logo=gnubash&logoColor=91ABC9) ![Secret Detection](https://img.shields.io/badge/Secret%20Detection-3C5273?style=flat) ![Pattern Matching](https://img.shields.io/badge/Pattern%20Matching-3C5273?style=flat) ![False-Pos Reduction](https://img.shields.io/badge/False--Pos%20Reduction-3C5273?style=flat) ![Multi-language](https://img.shields.io/badge/Multi--language-3C5273?style=flat)
+
+**[→ View on GitHub](https://github.com/CoreCoderX/Keymontr)**
+
+</div>
+
+---
+
+<div align="center">
+
+### [CrashPulse](https://github.com/CoreCoderX/CrashPulse-accident-detection)
+
+**Human-reviewed accident alerts — evidence first, action never automated.**
+
+The Android client for the CrashPulse traffic accident detection system. Receives detector-confirmed incidents over Firebase Cloud Messaging and turns them into a full-screen, alarm-grade alert carrying the strongest evidence frame — then leaves every decision and every outward action to the person reviewing it.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-182333?style=flat&logo=kotlin&logoColor=91ABC9) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-182333?style=flat&logo=jetpackcompose&logoColor=91ABC9) ![Firebase FCM](https://img.shields.io/badge/Firebase%20FCM-182333?style=flat&logo=firebase&logoColor=91ABC9) ![Retrofit](https://img.shields.io/badge/Retrofit-182333?style=flat&logo=square&logoColor=91ABC9) ![Human-in-the-loop](https://img.shields.io/badge/Human--in--the--loop-3C5273?style=flat) ![Full-screen Alerts](https://img.shields.io/badge/Full--screen%20Alerts-3C5273?style=flat) ![Auditable Actions](https://img.shields.io/badge/Auditable%20Actions-3C5273?style=flat)
+
+**[→ View on GitHub](https://github.com/CoreCoderX/CrashPulse-accident-detection)**
+
+</div>
+
+---
+
+<div align="center">
+
+### [PatchPilot](https://github.com/CoreCoderX/PatchPilot)
+
+**Dependency intelligence and controlled repair for VS Code — diff first, never manifest-blind.**
+
+Finds known vulnerabilities across npm, Maven and Python dependencies, plans a reviewed upgrade, validates it with your own test commands, and rolls back byte-for-byte. The model may propose source repairs, but it never chooses a version or touches a manifest.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-182333?style=flat&logo=typescript&logoColor=91ABC9) ![VS Code](https://img.shields.io/badge/VS%20Code-182333?style=flat&logo=visualstudiocode&logoColor=91ABC9) ![Node.js](https://img.shields.io/badge/Node.js-182333?style=flat&logo=nodedotjs&logoColor=91ABC9) ![OSV](https://img.shields.io/badge/OSV%20Advisories-182333?style=flat&logo=opensourceinitiative&logoColor=91ABC9) ![Dependency Intelligence](https://img.shields.io/badge/Dependency%20Intelligence-3C5273?style=flat) ![Vulnerability Repair](https://img.shields.io/badge/Vulnerability%20Repair-3C5273?style=flat) ![Diff-first Approval](https://img.shields.io/badge/Diff--first%20Approval-3C5273?style=flat) ![Snapshot Rollback](https://img.shields.io/badge/Snapshot%20Rollback-3C5273?style=flat)
+
+**[→ View on GitHub](https://github.com/CoreCoderX/PatchPilot)**
+
+</div>
+
+---
 
 <div align="center">
 
@@ -78,38 +126,6 @@ Most banking tutorials stop at CRUD. This one doesn't. Multi-factor authenticati
 ![Java](assets/java-badge.svg) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-182333?style=flat&logo=springboot&logoColor=91ABC9) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-182333?style=flat&logo=postgresql&logoColor=91ABC9) ![Redis](https://img.shields.io/badge/Redis-182333?style=flat&logo=redis&logoColor=91ABC9) ![2FA / TOTP](https://img.shields.io/badge/2FA%20%2F%20TOTP-3C5273?style=flat) ![Idempotent UPI](https://img.shields.io/badge/Idempotent%20UPI-3C5273?style=flat) ![Ledger Accounting](https://img.shields.io/badge/Ledger%20Accounting-3C5273?style=flat)
 
 **[→ View on GitHub](https://github.com/CoreCoderX/BankBackendApp)**
-
-</div>
-
----
-
-<div align="center">
-
-### [Keymontr](https://github.com/CoreCoderX/Keymontr)
-
-**Secret scanning focused on false-positive reduction, not just pattern matching.**
-
-Secret detection is easy. False-positive reduction isn't. Keymontr scans source code for exposed credentials using multi-language pattern matching, lockfile exclusions, build output filtering, and structural detection gates.
-
-![GNU Bash](https://img.shields.io/badge/CLI%20Tool-182333?style=flat&logo=gnubash&logoColor=91ABC9) ![Secret Detection](https://img.shields.io/badge/Secret%20Detection-3C5273?style=flat) ![Pattern Matching](https://img.shields.io/badge/Pattern%20Matching-3C5273?style=flat) ![False-Pos Reduction](https://img.shields.io/badge/False--Pos%20Reduction-3C5273?style=flat) ![Multi-language](https://img.shields.io/badge/Multi--language-3C5273?style=flat)
-
-**[→ View on GitHub](https://github.com/CoreCoderX/Keymontr)**
-
-</div>
-
----
-
-<div align="center">
-
-### ZenXHub *(Active Development)*
-
-**Offline-first AI model infrastructure — catalog, cache, and CLI/TUI.**
-
-The part of AI applications most people skip: the infrastructure. An offline-first model discovery catalog with stale-while-revalidate caching, provider runtime abstraction, and a CLI/TUI developer interface.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-182333?style=flat&logo=typescript&logoColor=91ABC9) ![GNU Bash](https://img.shields.io/badge/CLI%20%2F%20TUI-182333?style=flat&logo=gnubash&logoColor=91ABC9) ![AI Infrastructure](https://img.shields.io/badge/AI%20Infrastructure-3C5273?style=flat) ![Local-First](https://img.shields.io/badge/Local--First%20Cache-3C5273?style=flat) ![Provider Routing](https://img.shields.io/badge/Provider%20Routing-3C5273?style=flat)
-
-![Status](https://img.shields.io/badge/Status-Active%20Development-607DA5?style=flat&labelColor=182333)
 
 </div>
 
